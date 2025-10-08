@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Audio files (don't include large files in repo)
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aiff
+
+# Output folders
+transcriptions/
+my_recordings/
+outputs/
+
+# Model files (downloaded automatically)
+*.pt
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
